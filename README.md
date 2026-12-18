@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0189-rotate-array](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/0202-happy-number) |
+| [1837-sum-of-digits-in-base-k](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1837-sum-of-digits-in-base-k) |
 | [1922-count-good-numbers](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1922-count-good-numbers) |
 ## Floyd's Cycle Finding Algorithm
 |  |
