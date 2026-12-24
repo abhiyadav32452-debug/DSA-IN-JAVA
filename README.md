@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1002-find-common-characters](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1002-find-common-characters) |
 | [1436-destination-city](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1436-destination-city) |
 | [1499-max-value-of-equation](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1499-max-value-of-equation) |
+| [1732-find-the-highest-altitude](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1732-find-the-highest-altitude) |
 | [1748-sum-of-unique-elements](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1748-sum-of-unique-elements) |
 | [1901-find-a-peak-element-ii](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1901-find-a-peak-element-ii) |
 ## Sorting
@@ -252,4 +253,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0938-range-sum-of-bst](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/0938-range-sum-of-bst) |
+## Prefix Sum
+|  |
+| ------- |
+| [1732-find-the-highest-altitude](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
