@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0500-keyboard-row](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/0500-keyboard-row) |
 | [0706-design-hashmap](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/0706-design-hashmap) |
+| [0724-find-pivot-index](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/0724-find-pivot-index) |
 | [0953-verifying-an-alien-dictionary](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/0953-verifying-an-alien-dictionary) |
 | [1002-find-common-characters](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1002-find-common-characters) |
 | [1436-destination-city](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1436-destination-city) |
@@ -256,5 +257,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0724-find-pivot-index](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/0724-find-pivot-index) |
 | [1732-find-the-highest-altitude](https://github.com/abhiyadav32452-debug/DSA-IN-JAVA/tree/master/1732-find-the-highest-altitude) |
 <!---LeetCode Topics End-->
